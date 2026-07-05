@@ -1,0 +1,52 @@
+/* ========================= */
+/* Dashboard Layout */
+/* ========================= */
+
+.main-content{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    min-height:100vh;
+    overflow-x:hidden;
+}
+.menu-btn{
+    display:none;
+}
+
+@media(max-width:768px){
+
+.main-content{
+    margin-left:0;
+    width:100%;
+}
+
+.menu-btn{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:fixed;
+
+    top:18px;
+    left:18px;
+
+    width:48px;
+    height:48px;
+
+    border:none;
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#7c3aed,#5b21b6);
+
+    color:#fff;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    box-shadow:0 15px 35px rgba(91,33,182,.25);
+
+    z-index:1200;
+}
+
+}
